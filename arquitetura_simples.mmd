@@ -1,0 +1,30 @@
+graph TD
+    A[Usuario] --> B[Interface Streamlit]
+    B --> C[Sidebar Navegacao]
+    C --> D[app.py Orquestrador]
+    
+    D --> E[Pagina Inicial]
+    D --> F[scripts/ Modulos]
+    
+    F --> G[saudacao.py]
+    F --> H[calculadora.py]
+    F --> I[gerador_senhas.py]
+    F --> J[analisador_texto.py]
+    
+    G --> K[Processamento]
+    H --> K
+    I --> K
+    J --> K
+    
+    K --> L[Resultado]
+    L --> B
+    
+    M[config.toml] --> B
+    N[requirements.txt] --> O[Python Environment]
+    O --> D
+    
+    style A fill:#e1f5fe
+    style B fill:#f3e5f5
+    style D fill:#fff3e0
+    style F fill:#e8f5e8
+    style K fill:#fce4ec

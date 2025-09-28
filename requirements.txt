@@ -1,0 +1,20 @@
+# PythonTools - Dependências do Projeto
+# Instale com: pip install -r requirements.txt
+
+# Framework principal para interfaces web
+streamlit>=1.50.0
+
+# Processamento de PDFs
+pdfplumber>=0.11.0
+
+# Bibliotecas padrão (já incluídas no Python)
+# math - operações matemáticas avançadas
+# random - geração de números aleatórios
+# secrets - geração criptograficamente segura
+# string - manipulação de strings
+# sys - funcionalidades do sistema
+# os - operações do sistema operacional
+# importlib - importação dinâmica de módulos
+# re - expressões regulares
+# collections - estruturas de dados especializadas
+# datetime - manipulação de datas e horários

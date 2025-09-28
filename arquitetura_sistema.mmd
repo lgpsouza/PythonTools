@@ -1,0 +1,33 @@
+graph TD
+    A[👤 Usuário] --> B[🌐 Interface Web<br/>Streamlit]
+    B --> C[📱 Sidebar<br/>Navegação]
+    C --> D[🎯 app.py<br/>Orquestrador]
+    
+    D --> E[🏠 Página Inicial]
+    D --> F[📦 scripts/<br/>Módulos]
+    
+    F --> G[🎯 saudacao.py<br/>executar_script()]
+    F --> H[🧮 calculadora.py<br/>executar_script()]
+    F --> I[🔐 gerador_senhas.py<br/>executar_script()]
+    F --> J[📝 analisador_texto.py<br/>executar_script()]
+    
+    G --> K[🔄 Processamento]
+    H --> K
+    I --> K
+    J --> K
+    
+    K --> L[📊 Resultado]
+    L --> B
+    
+    M[⚙️ .streamlit/<br/>config.toml] --> B
+    N[📋 requirements.txt] --> O[🐍 Python<br/>Environment]
+    O --> D
+    
+    P[🧪 test_funcionalidades.py] --> F
+    Q[📖 README.md] --> R[📚 Documentação]
+    
+    style A fill:#e1f5fe
+    style B fill:#f3e5f5
+    style D fill:#fff3e0
+    style F fill:#e8f5e8
+    style K fill:#fce4ec
